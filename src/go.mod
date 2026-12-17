@@ -5,7 +5,7 @@ go 1.26.9
 require (
 	github.com/WeidiDeng/caddy-cloudflare-ip v0.0.0-20231130002422-f53b62aa13cb
 	github.com/caddy-dns/cloudflare v0.2.4
-	github.com/caddyserver/transform-encoder v0.0.0-20260423033309-ba4124974830
+	github.com/caddyserver/transform-encoder v0.0.0-20261214190648-aa38ba9fac31
 	github.com/corazawaf/coraza-caddy/v2 v2.7.0
 	github.com/fvbommel/caddy-combine-ip-ranges v0.0.1
 	github.com/hslatman/caddy-crowdsec-bouncer v0.15.1
@@ -33,7 +33,7 @@ require (
 	github.com/aryann/difflib v0.0.0-20210328193216-ff5ff6dc229b // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/bits-and-blooms/bitset v1.25.0 // indirect
-	github.com/buger/jsonparser v1.6.1 // indirect
+	github.com/buger/jsonparser v1.7.0 // indirect
 	github.com/caddyserver/caddy/v2 v2.11.7 // indirect
 	github.com/caddyserver/certmagic v0.25.6 // indirect
 	github.com/caddyserver/zerossl v0.1.6 // indirect
