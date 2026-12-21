@@ -37,6 +37,12 @@ updates:
       include: "scope"
     cooldown:
       default-days: 0
+    ignore:
+      # Held at 0.14.x (maintainer, 2026-12-21): 0.15 pulls in CrowdSec 1.8, which needs kaptinlin/jsonschema 0.7,
+      # and Coraza 3.8.2 (a security release) only builds against jsonschema 0.4. Drop this once a Coraza release
+      # builds against jsonschema 0.7 or later.
+      - dependency-name: "github.com/hslatman/caddy-crowdsec-bouncer"
+        versions: [">= 0.15.0"]
 
   # `src/Dockerfile`: `caddy:<version>-builder` and `caddy:<version>`. Both tags are pinned to a readable version,
   # which is what lets this entry propose anything; a floating tag would opt the image out.
